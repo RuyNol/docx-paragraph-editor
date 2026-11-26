@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 编辑器生成的备份与临时文件
+*.备份-*.docx
+*.tmp
+
+# IDE
+.vs/
+.idea/
+.vscode/
