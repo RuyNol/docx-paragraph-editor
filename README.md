@@ -23,9 +23,9 @@
 
 ## 快速开始
 
-**方式一：双击 exe**
+**方式一：下载 exe**
 
-`dist/DocxParagraphEditor.exe`，双击即用，也可以把 `.docx` 直接拖到 exe 上（或"发送到→桌面快捷方式"里带参数）。
+到 [Releases](https://github.com/RuyNol/docx-paragraph-editor/releases) 下载 `DocxParagraphEditor.exe`，双击即用；也可以把 `.docx` 直接拖到 exe 上。
 
 **方式二：源码运行**（需要 Python 3.10+，且自带 tkinter 的完整版 Python）
 
@@ -70,6 +70,7 @@ python docx_editor.py "D:\论文\开题报告.docx"   # 直接打开某个文件
 - 文本框里的嵌套段落会被并入外层段落处理。
 - 文档若被 Word 占用，保存会提示先关闭 Word。
 - XML 损坏的文档会直接拒绝打开，避免写坏原文件。
+- PyInstaller 打的单文件 exe 可能被杀毒软件误报（打包工具的常见现象），不放心可以直接用源码跑。
 
 ## 目录结构
 
